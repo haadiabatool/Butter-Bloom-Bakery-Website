@@ -22,5 +22,7 @@ Build a visually appealing and responsive website.
 
 ## ScreenShots
 
-![Bakery-website](bakery-image-1.jpeg)
-![Bakery-website](bakery-image-2.jpeg)
+![Bakery-website](butter-bloom-image-1.jpeg)
+![Bakery-website](butter-bloom-image-3.jpeg)
+![Bakery-website](butter-bloom-image-2.jpeg)
+
